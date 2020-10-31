@@ -4,6 +4,7 @@
 ###### Users are separated into two groups: [Manually] Verified depressed individuals, and individuals with no apparent depression manifested.
 ###### Timeframes of users are plotted in order to expand into their chronological habits
 ###### Hierarchical Clustering proved useful in order to visualise the sub-groups and their respective differentiation in (possibly subconscious) time preference to submit content.
+###### XGBoost was used in order to train the first model. test size = 0.2. features = [wordCount, datetime], label = diagnose, metrics = [confusion matrix, accuracy, standard deviation]
 ###### (to be updated...)
 #### Tools used:
 - praw (Reddit API, web scraping)
